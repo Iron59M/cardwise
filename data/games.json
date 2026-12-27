@@ -1,0 +1,631 @@
+[
+  {
+    "name": "Poker (Texas Hold’em)",
+    "category": "Strategy",
+    "players": "2–10 players",
+    "time": "20–60 min",
+    "difficulty": "Intermediate",
+    "deck": "52-card deck",
+    "emoji": "♠",
+    "color": "rose",
+    "intro": "Build the best five-card poker hand—or make everyone else fold.",
+    "setup": [
+      "Each player gets two private hole cards.",
+      "Place the small blind and big blind to start the pot.",
+      "Put three community cards face up for the flop, then one for the turn and one for the river."
+    ],
+    "rules": [
+      "Betting rounds happen before the flop, after the flop, after the turn, and after the river.",
+      "On your turn, you can fold, check (if no bet is outstanding), call, bet, or raise.",
+      "Make your best five-card hand using any combination of your two hole cards and the five community cards.",
+      "If more than one player remains after the final betting round, reveal hands at showdown.",
+      "Standard hand ranking, strongest first: royal flush, straight flush, four of a kind, full house, flush, straight, three of a kind, two pair, one pair, high card."
+    ],
+    "win": "Win the pot by having the best hand at showdown or by getting every other player to fold.",
+    "tips": [
+      "You do not have to use both of your hole cards.",
+      "Agree on betting limits before starting."
+    ]
+  },
+  {
+    "name": "Blackjack",
+    "category": "Classic",
+    "players": "2+ players vs dealer",
+    "time": "10–20 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "♦",
+    "color": "amber",
+    "intro": "Get closer to 21 than the dealer without going over.",
+    "setup": [
+      "Choose one person to act as dealer.",
+      "Each player gets two cards; the dealer usually gets one face up and one face down.",
+      "Number cards count as their number, face cards count as 10, and aces count as 1 or 11."
+    ],
+    "rules": [
+      "On your turn, hit to take another card or stand to keep your total.",
+      "You bust and lose if your total goes over 21.",
+      "A two-card ace plus a ten-value card is a blackjack, usually paying 3:2 under common rules.",
+      "After all players finish, the dealer reveals the hidden card and follows the table rule, commonly hitting until 17.",
+      "If the dealer busts, remaining players win; otherwise compare totals. Equal totals push (tie)."
+    ],
+    "win": "Finish with a total closer to 21 than the dealer without busting.",
+    "tips": [
+      "House rules vary for soft 17, doubling, and splitting.",
+      "Settle rules and stakes before dealing."
+    ]
+  },
+  {
+    "name": "Solitaire (Klondike)",
+    "category": "Solo",
+    "players": "1 player",
+    "time": "5–15 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "♣",
+    "color": "emerald",
+    "intro": "Sort every card into four suit piles, from ace through king.",
+    "setup": [
+      "Deal seven tableau columns: one card in the first, two in the second, up to seven in the seventh. Only each column’s top card is face up.",
+      "Put the remaining cards in a face-down stock pile.",
+      "Leave space for four foundation piles, one per suit."
+    ],
+    "rules": [
+      "Build tableau columns downward in alternating colors (red on black, black on red).",
+      "Move only face-up cards; a sequence can move together if its order is valid.",
+      "An ace starts a foundation. Build each foundation upward by suit from ace to king.",
+      "Flip the top face-down card in a column when the cards above it are moved away.",
+      "An empty tableau space can usually be filled only by a king or a sequence starting with a king.",
+      "Draw from the stock according to your chosen one-card or three-card rule."
+    ],
+    "win": "Move all 52 cards to the four foundations in suit order.",
+    "tips": [
+      "Choose draw-one for an easier game.",
+      "Look for moves that uncover face-down cards."
+    ]
+  },
+  {
+    "name": "Crazy Eights",
+    "category": "Family",
+    "players": "2–7 players",
+    "time": "10–20 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "♥",
+    "color": "violet",
+    "intro": "Be the first to empty your hand by matching suit or rank.",
+    "setup": [
+      "Deal five cards each (seven each in a two-player game is a common variant).",
+      "Place the rest face down as a draw pile and turn one card face up to start the discard pile."
+    ],
+    "rules": [
+      "On your turn, play a card matching the top discard’s suit or rank.",
+      "An eight is wild: play it and name the suit that the next player must follow.",
+      "If you cannot play, draw according to the agreed rule—often until you can play, or draw one and pass.",
+      "If the draw pile runs out, reshuffle the discard pile except its top card.",
+      "Agree whether a playable card drawn immediately can be played and whether the last card may be an eight."
+    ],
+    "win": "The first player to play all their cards wins the hand.",
+    "tips": [
+      "Save an eight for a moment when you need to change suit.",
+      "Use a consistent draw rule so everyone knows what happens."
+    ]
+  },
+  {
+    "name": "Go Fish",
+    "category": "Family",
+    "players": "2–6 players",
+    "time": "10–20 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "🐟",
+    "color": "sky",
+    "intro": "Ask for ranks, collect four-of-a-kind sets, and remember what others hold.",
+    "setup": [
+      "Deal seven cards each for two or three players, or five each for four or more.",
+      "Place the remaining cards face down as the fish pond."
+    ],
+    "rules": [
+      "On your turn, ask one player for a rank you already have in your hand.",
+      "If they have cards of that rank, they must give you all of them; take another turn.",
+      "If they do not, they say “Go fish” and you draw one card from the pond.",
+      "Whenever you collect all four suits of a rank, lay that set face up.",
+      "If your hand runs out, draw a card if the pond still has cards; house rules can vary."
+    ],
+    "win": "When the game ends, the player with the most four-card sets wins.",
+    "tips": [
+      "You can only ask for a rank you already hold.",
+      "Remember which ranks people ask for."
+    ]
+  },
+  {
+    "name": "War",
+    "category": "Classic",
+    "players": "2 players",
+    "time": "10–30 min",
+    "difficulty": "Very easy",
+    "deck": "52-card deck",
+    "emoji": "⚔️",
+    "color": "slate",
+    "intro": "Flip cards at the same time; the higher rank takes the round.",
+    "setup": [
+      "Shuffle and deal the entire deck face down, split evenly between two players.",
+      "Keep your pile face down and do not look at your cards."
+    ],
+    "rules": [
+      "Both players flip their top card at the same time.",
+      "The higher rank wins and takes both cards, placing them at the bottom of their pile.",
+      "For a tie, each player places three cards face down and one face up (if available); compare the new face-up cards.",
+      "The winner of a war takes all cards in the middle. If another tie occurs, repeat.",
+      "If a player does not have enough cards for a war, agree in advance how to resolve it."
+    ],
+    "win": "Win all the cards, or be the player with cards when your group decides to stop.",
+    "tips": [
+      "War is mostly luck, so it is great for beginners.",
+      "A full game can take a long time; a timer variant can help."
+    ]
+  },
+  {
+    "name": "Rummy",
+    "category": "Classic",
+    "players": "2–6 players",
+    "time": "15–30 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "🂡",
+    "color": "teal",
+    "intro": "Make sets and runs, then get rid of your unmatched cards.",
+    "setup": [
+      "Deal 10 cards each for two players; for three or four, many versions deal seven; for five or six, six is common.",
+      "Place the remaining deck face down and turn one card up beside it to start the discard pile."
+    ],
+    "rules": [
+      "A set is three or four cards of the same rank. A run is three or more consecutive cards in the same suit.",
+      "On each turn, draw either the stock’s top card or the discard pile’s top card.",
+      "You may lay down valid melds and, where house rules allow, add cards to melds already on the table.",
+      "End your turn by discarding one card face up.",
+      "A round ends when a player gets rid of all cards, usually by discarding their last card."
+    ],
+    "win": "Have the lowest total of unmatched cards when a round ends; play multiple rounds if desired.",
+    "tips": [
+      "Ace-low versus ace-high runs should be agreed on.",
+      "Rummy has many variants; agree on laying-off rules first."
+    ]
+  },
+  {
+    "name": "Hearts",
+    "category": "Trick-taking",
+    "players": "4 players",
+    "time": "25–45 min",
+    "difficulty": "Intermediate",
+    "deck": "52-card deck",
+    "emoji": "♥",
+    "color": "rose",
+    "intro": "Avoid taking hearts and especially the queen of spades.",
+    "setup": [
+      "Remove jokers and deal all 52 cards, 13 to each player.",
+      "At the start of most hands, each player passes three cards; the pass direction rotates each hand."
+    ],
+    "rules": [
+      "The player with the two of clubs leads the first trick, and players must follow suit if able.",
+      "If you cannot follow suit, you may play another suit. Hearts usually cannot be led until broken (a heart has been discarded), unless you have only hearts.",
+      "The highest card of the suit led wins the trick and leads next.",
+      "Each heart taken is worth 1 penalty point; the queen of spades is worth 13.",
+      "A player who takes every heart and the queen of spades “shoots the moon”; commonly, all opponents receive 26 points instead."
+    ],
+    "win": "The lowest score wins when someone reaches the agreed limit, commonly 100 points.",
+    "tips": [
+      "Passing the queen of spades can be wise if you have no protection.",
+      "Track which high cards have already been played."
+    ]
+  },
+  {
+    "name": "Spades",
+    "category": "Trick-taking",
+    "players": "4 players",
+    "time": "20–40 min",
+    "difficulty": "Intermediate",
+    "deck": "52-card deck",
+    "emoji": "♠",
+    "color": "indigo",
+    "intro": "Partner up, bid how many tricks your team can take, and use spades as trump.",
+    "setup": [
+      "Sit opposite your partner and deal 13 cards to each player.",
+      "Each player bids a number of tricks they expect to win; team bids are added together."
+    ],
+    "rules": [
+      "The player to the dealer’s left leads the first trick; players must follow the suit led if possible.",
+      "If unable to follow suit, a player may play a spade or discard another suit.",
+      "The highest card in the led suit wins unless a spade is played; then the highest spade wins.",
+      "Spades generally cannot be led until broken, unless the leader has only spades.",
+      "A team that meets its bid scores 10 points per bid trick plus 1 per overtrick (bag). Missing the bid commonly costs 10 points per bid trick."
+    ],
+    "win": "First team to the agreed target, often 500 points, wins. Confirm nil bids and bag penalties before play.",
+    "tips": [
+      "Bid realistically with your partner.",
+      "Remember that spades trump every other suit."
+    ]
+  },
+  {
+    "name": "Gin Rummy",
+    "category": "Classic",
+    "players": "2 players",
+    "time": "10–25 min",
+    "difficulty": "Intermediate",
+    "deck": "52-card deck",
+    "emoji": "♦",
+    "color": "amber",
+    "intro": "Build sets and runs, then knock when your deadwood is low.",
+    "setup": [
+      "Deal ten cards to each player.",
+      "Place the rest face down as stock and turn one card face up to begin the discard pile."
+    ],
+    "rules": [
+      "A meld is a set of same-rank cards or a run of three or more cards in one suit.",
+      "On each turn, draw the top stock card or the top discard, then discard one card.",
+      "Unmelded cards are deadwood: aces count 1, number cards face value, and face cards 10.",
+      "You may knock at the end of a turn if your deadwood is 10 points or less, under standard rules.",
+      "After a knock, both players lay out melds; the opponent may lay off cards on the knocker’s melds. Gin means all ten cards are melded and usually earns a bonus."
+    ],
+    "win": "Score points for having less deadwood than your opponent; play to a target such as 100 points.",
+    "tips": [
+      "Keep flexible cards that can join more than one possible run.",
+      "Scoring bonuses vary by version."
+    ]
+  },
+  {
+    "name": "Old Maid",
+    "category": "Family",
+    "players": "2–6 players",
+    "time": "10–15 min",
+    "difficulty": "Very easy",
+    "deck": "Standard deck with one queen removed, or a dedicated deck",
+    "emoji": "👵",
+    "color": "pink",
+    "intro": "Pair matching cards and avoid being left with the unpaired Old Maid.",
+    "setup": [
+      "Remove one queen from a standard deck, leaving one queen unmatched.",
+      "Deal all cards to the players. Everyone lays down any matching pairs from their hand."
+    ],
+    "rules": [
+      "On your turn, offer your hand face down to the next player, who draws one card without seeing it.",
+      "If the drawn card forms a pair with a card in their hand, they put that pair down.",
+      "Continue around the table, drawing from the next player and laying down pairs.",
+      "Players who have no cards are safe and leave the round.",
+      "Do not show your cards; the fun is in choosing which hidden card to draw."
+    ],
+    "win": "Avoid being the final player holding the unmatched queen (the Old Maid).",
+    "tips": [
+      "Hold your cards fanned out so others can choose fairly.",
+      "A dedicated Old Maid deck may use different matching pictures."
+    ]
+  },
+  {
+    "name": "Slapjack",
+    "category": "Fast & fun",
+    "players": "2–6 players",
+    "time": "5–15 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "✋",
+    "color": "orange",
+    "intro": "Stay alert and be first to slap the pile when a jack appears.",
+    "setup": [
+      "Shuffle and deal the deck as evenly as possible, face down.",
+      "Players keep their own piles face down."
+    ],
+    "rules": [
+      "Players take turns flipping their top card into a shared center pile, turning it outward so everyone sees it at once.",
+      "When a jack appears, everyone may slap the center pile.",
+      "The first hand clearly on the pile wins all cards in the center and adds them face down to their own pile.",
+      "If someone slaps when no jack is showing, use a house penalty such as giving one card to the center pile.",
+      "If a player runs out, house rules may let them stay in until the next jack or leave immediately."
+    ],
+    "win": "Collect all cards, or have the most cards when the group ends the game.",
+    "tips": [
+      "Keep hands clear of the pile until a jack appears.",
+      "Agree on what counts as a false slap."
+    ]
+  },
+  {
+    "name": "Speed",
+    "category": "Fast & fun",
+    "players": "2 players",
+    "time": "3–10 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "⚡",
+    "color": "yellow",
+    "intro": "Race to play every card by placing ranks one higher or lower than the center piles.",
+    "setup": [
+      "Deal each player a 15-card draw pile and a five-card hand.",
+      "Place two single cards face down in the middle with separate draw piles beside them; exact setup varies by edition."
+    ],
+    "rules": [
+      "Both players play at the same time—there are no turns.",
+      "Flip the center starter cards to begin.",
+      "Play a card from your hand onto either center pile if it is one rank above or below the top card; suits do not matter.",
+      "Refill your hand from your personal draw pile to five cards when possible.",
+      "If neither player can play, each flips a card from a side pile onto a center pile and play resumes.",
+      "Aces may wrap around to kings only if agreed beforehand."
+    ],
+    "win": "The first player to empty both their hand and personal draw pile wins.",
+    "tips": [
+      "Keep your hand sorted by rank.",
+      "Check both center piles before making a move."
+    ]
+  },
+  {
+    "name": "Euchre",
+    "category": "Trick-taking",
+    "players": "4 players",
+    "time": "20–35 min",
+    "difficulty": "Intermediate",
+    "deck": "24-card deck: 9 through ace",
+    "emoji": "♣",
+    "color": "emerald",
+    "intro": "A partnership trick-taking game with a trump suit chosen each hand.",
+    "setup": [
+      "Form two teams of partners sitting opposite each other.",
+      "Use 9, 10, jack, queen, king, ace in each suit and deal five cards to each player.",
+      "Turn the next card face up as a possible trump suit."
+    ],
+    "rules": [
+      "Players decide whether to order up the turned suit as trump; if declined, a second round lets players name another suit.",
+      "The jack of trump is the right bower and the jack of the same color is the left bower; both are highest trump cards.",
+      "Players must follow the suit led if able. The highest trump wins, or the highest card in the led suit if no trump is played.",
+      "The team that chose trump must take at least three of five tricks to score.",
+      "Taking all five tricks is a march and usually scores more; failing the contract is being euchred and gives points to opponents."
+    ],
+    "win": "First team to 10 points commonly wins; scoring details vary by region.",
+    "tips": [
+      "The left bower counts as trump, not its printed suit.",
+      "Discuss going alone and scoring before the first deal."
+    ]
+  },
+  {
+    "name": "Bridge",
+    "category": "Trick-taking",
+    "players": "4 players",
+    "time": "30+ min",
+    "difficulty": "Advanced",
+    "deck": "52-card deck",
+    "emoji": "♠",
+    "color": "blue",
+    "intro": "Bid with a partner to make a contract, then try to win the promised tricks.",
+    "setup": [
+      "Sit in two partnerships, partners opposite. Deal 13 cards to each player.",
+      "Auction begins with the dealer and continues clockwise; players bid a level and a trump suit or no-trump, or pass."
+    ],
+    "rules": [
+      "Bids promise a number of tricks above six (a 1-level contract promises seven tricks).",
+      "Each bid must outrank the previous bid; three consecutive passes end the auction.",
+      "The winning bidder’s partnership plays the contract; the player who first named the final trump suit becomes declarer.",
+      "Declarer’s partner lays their cards face up as dummy after the opening lead. Declarer plays from both their own hand and dummy.",
+      "Players must follow suit if possible. The highest card of the led suit wins unless trump is played, in which case the highest trump wins.",
+      "Scoring depends on contract level, strain, vulnerability, and over/undertricks; use a score sheet or beginner bridge app."
+    ],
+    "win": "Earn more points than the opposing partnership over a session by bidding and making contracts.",
+    "tips": [
+      "Start with a beginner bidding system.",
+      "Bridge scoring is detailed; learn it alongside a reference card."
+    ]
+  },
+  {
+    "name": "Cribbage",
+    "category": "Classic",
+    "players": "2 players",
+    "time": "15–30 min",
+    "difficulty": "Intermediate",
+    "deck": "52-card deck and a cribbage board",
+    "emoji": "🂡",
+    "color": "lime",
+    "intro": "Score combinations of 15s, pairs, runs and flushes during play and show.",
+    "setup": [
+      "Deal six cards to each player. Each discards two cards into the dealer’s crib.",
+      "Cut the deck for a starter card; a jack starter gives the dealer two points (“his heels”)."
+    ],
+    "rules": [
+      "During pegging, players alternate laying one card face up while keeping a running total no higher than 31.",
+      "Score 2 for making 15 or 31, 2 for a pair, 6 for three of a kind, 12 for four of a kind, and points for runs formed by the latest cards.",
+      "When a player cannot play without exceeding 31, they say “go”; the other player may continue if possible.",
+      "After pegging, players count their hands using the starter card as part of each hand; the dealer counts the crib too.",
+      "A hand scores 2 for each combination totaling 15, pairs, runs, and a four-card flush in hand (five-card flush in crib only if starter matches suit)."
+    ],
+    "win": "First player to reach 121 points on the board wins.",
+    "tips": [
+      "Count every distinct combination that scores 15.",
+      "The crib belongs to the dealer, so discard with that in mind."
+    ]
+  },
+  {
+    "name": "Canasta",
+    "category": "Melding",
+    "players": "4 players (partnerships)",
+    "time": "45–90 min",
+    "difficulty": "Advanced",
+    "deck": "Two 52-card decks plus four jokers",
+    "emoji": "🃏",
+    "color": "purple",
+    "intro": "Collect melds of matching ranks and build seven-card canastas.",
+    "setup": [
+      "Partners sit opposite each other. Deal 11 cards to each player in the common four-player version.",
+      "Put the rest in the stock and turn one card up to start the discard pile."
+    ],
+    "rules": [
+      "A meld is usually at least three cards of the same rank; wild cards have restrictions and cannot outnumber natural cards in a meld.",
+      "On your turn, draw from stock or take the discard pile if you meet the version’s requirements, then meld if allowed and discard one card.",
+      "A canasta is a meld of seven cards of the same rank; a natural canasta has no wild cards and scores more.",
+      "Red threes are bonus cards and are handled separately under standard rules.",
+      "A team usually needs a minimum meld value to make its first meld, depending on its current score."
+    ],
+    "win": "Score for melds, canastas and bonuses; the first team to reach 5,000 points commonly wins.",
+    "tips": [
+      "Canasta has many detailed pile-taking rules; keep a rule sheet nearby.",
+      "Keep natural cards together to build stronger canastas."
+    ]
+  },
+  {
+    "name": "President (Scum)",
+    "category": "Party",
+    "players": "4–7 players",
+    "time": "15–30 min",
+    "difficulty": "Easy",
+    "deck": "52-card deck",
+    "emoji": "👑",
+    "color": "fuchsia",
+    "intro": "Climb the social ladder by shedding all your cards before everyone else.",
+    "setup": [
+      "Deal the whole deck as evenly as possible.",
+      "Agree on rank order; a common order is 3 low through 2 high, with suits usually irrelevant."
+    ],
+    "rules": [
+      "The first player leads one or more cards of the same rank.",
+      "Each next player must play the same number of cards of a higher rank or pass.",
+      "When all other players pass, clear the pile; the last player to play leads the next pile.",
+      "Continue until players empty their hands; finishing order determines titles for the next round.",
+      "Between rounds, common variants have the lowest-ranked player give their best cards to the President and receive unwanted cards in return."
+    ],
+    "win": "Be the first to empty your hand to become President for that round.",
+    "tips": [
+      "Agree whether 2s clear the pile or are simply high.",
+      "Rules vary widely between groups, so settle special powers first."
+    ]
+  },
+  {
+    "name": "Pinochle",
+    "category": "Trick-taking",
+    "players": "4 players (partnerships)",
+    "time": "45–90 min",
+    "difficulty": "Advanced",
+    "deck": "48 cards: two copies each of 9, 10, jack, queen, king, ace",
+    "emoji": "♦",
+    "color": "orange",
+    "intro": "Bid for the right to name trump, score melds, then win valuable tricks.",
+    "setup": [
+      "Form two partnerships sitting opposite. Use the special 48-card deck and deal 12 cards to each player.",
+      "Auction bids represent the points a team commits to score; the high bidder names trump."
+    ],
+    "rules": [
+      "Before tricks, players score melds such as marriages (king and queen of a suit), trump marriage, and the pinochle (jack of diamonds plus queen of spades).",
+      "The high bidder leads first and names trump. Players follow suit when possible; common rules require trumping if unable to follow suit.",
+      "The highest card of the led suit wins unless trump is played, when the highest trump wins.",
+      "Teams score points from melds and from aces, tens and kings captured in tricks, plus the final trick bonus.",
+      "If the bidding team fails to reach its bid, it is set and loses the bid amount under common scoring."
+    ],
+    "win": "Play to a target agreed in advance, often 1,500 points.",
+    "tips": [
+      "Use a scoring reference for meld values.",
+      "Remember there are two copies of each card rank and suit."
+    ]
+  },
+  {
+    "name": "Baccarat",
+    "category": "Casino classic",
+    "players": "2+ players vs banker",
+    "time": "10–20 min",
+    "difficulty": "Easy",
+    "deck": "Six to eight 52-card decks commonly",
+    "emoji": "♦",
+    "color": "slate",
+    "intro": "Choose Player, Banker or Tie; the hand closest to nine wins.",
+    "setup": [
+      "The dealer deals two cards to the Player hand and two to the Banker hand.",
+      "Aces count 1, 2–9 count face value, and tens and face cards count 0. Only the last digit of the total matters."
+    ],
+    "rules": [
+      "Add each hand’s card values and keep only the ones digit: 7 + 8 = 15, so the hand total is 5.",
+      "A natural 8 or 9 with the first two cards usually ends the round.",
+      "Otherwise, fixed drawing rules determine whether Player or Banker receives a third card. These rules are best followed by a printed chart or dealer.",
+      "The hand closest to 9 wins; equal totals are a tie.",
+      "Casino payout and commission rules differ; this is a rules overview, not gambling advice."
+    ],
+    "win": "The winning hand is the one with a total nearest to nine.",
+    "tips": [
+      "A third-card rule chart handles the tricky part.",
+      "You can play a no-money version just to learn the scoring."
+    ]
+  },
+  {
+    "name": "Uno",
+    "category": "Family",
+    "players": "2–10 players",
+    "time": "15–30 min",
+    "difficulty": "Easy",
+    "deck": "UNO deck",
+    "emoji": "🌈",
+    "color": "rose",
+    "intro": "Match color or number, use action cards, and remember to call UNO.",
+    "setup": [
+      "Deal seven cards to each player. Put the rest face down as the draw pile and flip one card to start the discard pile.",
+      "If the first card is an action card, follow the edition’s opening-card rule."
+    ],
+    "rules": [
+      "Play a card matching the top discard by color, number or symbol.",
+      "If you cannot play, draw one card; whether you may immediately play it depends on the edition’s rules.",
+      "Skip makes the next player lose a turn; Reverse changes direction; Draw Two makes the next player draw and miss a turn.",
+      "Wild lets the player choose the color. Wild Draw Four changes color and makes the next player draw four, subject to the official challenge rule.",
+      "When you have one card left, call “UNO.” If caught failing to call it under the game’s timing rule, draw the penalty cards.",
+      "Stacking draw cards is a popular house rule but is not part of standard official rules."
+    ],
+    "win": "The first player to empty their hand wins the round; points across rounds are optional.",
+    "tips": [
+      "Decide whether house rules like stacking are allowed before starting.",
+      "Keep track of the chosen color after a wild."
+    ]
+  },
+  {
+    "name": "Phase 10",
+    "category": "Family",
+    "players": "2–6 players",
+    "time": "45–90 min",
+    "difficulty": "Easy",
+    "deck": "Phase 10 deck",
+    "emoji": "🔟",
+    "color": "indigo",
+    "intro": "Complete ten specific card combinations in order before your opponents.",
+    "setup": [
+      "Deal ten cards to each player. Put the rest face down as a draw pile and flip one card to start the discard pile.",
+      "The ten phases are printed on the game reference card; everyone starts at phase one."
+    ],
+    "rules": [
+      "On your turn, draw one card from the draw pile or discard pile, then discard one card.",
+      "When you have the complete combination for your current phase, lay it down face up.",
+      "A set is cards of the same number; a run is consecutive numbers; a color phase requires matching colors. Wilds and skips have special uses.",
+      "After laying down a phase, you may “hit” by adding suitable cards to your own or other players’ completed phases.",
+      "A round ends when someone discards their last card. Players who completed their phase advance; others repeat the same phase next round."
+    ],
+    "win": "Be the first player to complete all ten phases. Ties can be broken by score.",
+    "tips": [
+      "Focus on your current phase rather than collecting for later ones.",
+      "Use the reference card for exact phase combinations."
+    ]
+  },
+  {
+    "name": "Egyptian Rat Screw",
+    "category": "Fast & fun",
+    "players": "2–6 players",
+    "time": "10–25 min",
+    "difficulty": "Intermediate",
+    "deck": "52-card deck",
+    "emoji": "🐍",
+    "color": "teal",
+    "intro": "Flip cards, watch for doubles or sandwiches, and react quickly to win the pile.",
+    "setup": [
+      "Shuffle and deal all cards face down as evenly as possible.",
+      "Agree on slap patterns and face-card challenge rules before play."
+    ],
+    "rules": [
+      "Players take turns flipping one card face up onto a shared pile.",
+      "A pair of matching ranks in a row (“double”) or a matching rank with one card between (“sandwich”) is a common slap pattern.",
+      "The first player to slap a valid pattern takes the center pile and places it under their deck.",
+      "When a jack, queen, king or ace appears, the next player has a limited number of chances to reveal another face card; exact counts vary by rank and house rules.",
+      "If they fail, the player who played the face card takes the pile; if they succeed, the challenge passes onward."
+    ],
+    "win": "Collect all cards, or be the last player with cards under your group’s agreed elimination rules.",
+    "tips": [
+      "This game has many house-rule variants—list the slap patterns first.",
+      "Keep hands safe and avoid forceful slapping."
+    ]
+  }
+]

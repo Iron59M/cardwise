@@ -1,15 +1,5 @@
-const CATEGORIES = [
-  "All games",
-  "Classic",
-  "Family",
-  "Trick-taking",
-  "Fast & fun",
-  "Strategy",
-  "Solo",
-  "Party",
-  "Melding",
-  "Casino classic",
-];
+let GAMES = [];
+let CATEGORIES = [];
 
 const STORAGE_KEY = "cardwise-saved";
 
@@ -399,5 +389,46 @@ function openFromHash() {
   if (game) state.selected = game;
 }
 
-openFromHash();
-render();
+function showStatus(title, message) {
+  app.innerHTML = `
+    <div class="empty-state">
+      <span>♧</span>
+      <h3>${escapeHtml(title)}</h3>
+      <p>${escapeHtml(message)}</p>
+    </div>
+  `;
+}
+
+async function loadCatalog() {
+  const [gamesResponse, categoriesResponse] = await Promise.all([
+    fetch("data/games.json"),
+    fetch("data/categories.json"),
+  ]);
+  if (!gamesResponse.ok || !categoriesResponse.ok) {
+    throw new Error("Could not load the card game catalog.");
+  }
+  const games = await gamesResponse.json();
+  const categories = await categoriesResponse.json();
+  if (!Array.isArray(games) || !Array.isArray(categories)) {
+    throw new Error("Catalog files must contain JSON arrays.");
+  }
+  GAMES = games;
+  CATEGORIES = categories;
+}
+
+async function start() {
+  showStatus("Shuffling the catalog", "Loading card games…");
+  try {
+    await loadCatalog();
+    openFromHash();
+    render();
+  } catch (error) {
+    showStatus(
+      "Could not load games",
+      "Serve this site over HTTP and check that data/games.json and data/categories.json are available."
+    );
+    console.error(error);
+  }
+}
+
+start();
