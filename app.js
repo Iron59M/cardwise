@@ -206,6 +206,18 @@ function homeView() {
           <h2>${state.savedOnly ? "Your saved games" : "Find your next game"}<span class="title-dot">.</span></h2>
           <p>${state.savedOnly ? "Your personal shortlist, ready for game night." : "Pick a game, learn the rules, and deal yourself in."}</p>
         </div>
+        <a class="card-promo" href="https://www.amazon.co.uk/s?k=bicycle+playing+cards&amp;crid=1NXA14LHBTX4N&amp;sprefix=bicycle+play%2Caps%2C172&amp;ref=nb_sb_ss_mvt-t11-ranker_1_12" target="_blank" rel="noreferrer">
+          <span class="promo-copy">
+            <span class="promo-eyebrow">THE DECK WE’D DEAL</span>
+            <span class="promo-title">Great games need <em>great cards.</em></span>
+            <span class="promo-cta">Buy recommended cards <b>↗</b></span>
+          </span>
+          <span class="promo-fan" aria-hidden="true">
+            <span class="promo-card promo-card-back"><span>✳<br>♠&#xFE0E;<br>✳</span></span>
+            <span class="promo-card promo-card-king"><i>K<br>♥&#xFE0E;</i><b>♥&#xFE0E;</b></span>
+            <span class="promo-card promo-card-ace"><i>A<br>♠&#xFE0E;</i><b>♠&#xFE0E;</b></span>
+          </span>
+        </a>
         <div class="game-count">
           <strong>${String(games.length).padStart(2, "0")}</strong>
           <span>GAMES FOUND</span>
