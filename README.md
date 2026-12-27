@@ -7,6 +7,16 @@ cardwise is a free guide to the most popular card games for the family or just y
 Website is live here:
 [Cardwise](https://cardwise-ebon.vercel.app/)
 
+Pushes to `master` do not deploy automatically. Preview deployments still run for other branches.
+
+To publish production from the Vercel dashboard:
+
+1. Open the [cardwise project](https://vercel.com/felixmavir-6364/cardwise).
+2. Go to **Deployments** and choose **Create Deployment**.
+3. Enter `master` or a specific commit SHA, then create the deployment.
+
+This setting takes effect after `vercel.json` is on `master`.
+
 ## Local preview
 
 This site loads the catalog with `fetch`, so open it through a static server rather than as a local file:
